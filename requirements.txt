@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+matplotlib
+seaborn
+jupyter
+ipykernel
+openpyxl
+python-dotenv

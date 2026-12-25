@@ -1,0 +1,28 @@
+# NIH datasets
+data/raw/*
+data/processed/*
+*.zip
+
+# Python virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Passwords and credentials
+.env
+profiles.yml
+secrets.toml
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
